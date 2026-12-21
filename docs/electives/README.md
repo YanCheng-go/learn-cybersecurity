@@ -1,6 +1,6 @@
 # Electives (pick 2)
 
-For building products, pick A and B. For a defence or operations role, pick C and F. Elective F is an extra I added; it is not modelled on a Stanford course.
+For building products, pick A and B. For a defence or operations role, pick C and F. To work with AI products or agents, pick B and G. Electives F and G are extras I added; they are not modelled on a Stanford course.
 
 | Elective | What it covers | Final project | Free course material |
 |---|---|---|---|
@@ -10,6 +10,7 @@ For building products, pick A and B. For a defence or operations role, pick C an
 | D. Blockchain security | Consensus, smart-contract bugs, wallets | Exploit a vulnerable smart contract | Ethernaut, Damn Vulnerable DeFi |
 | E. Secure software | Code review, threat modelling, software bill of materials (SBOM), secure build pipelines | Add security checks to a build pipeline | OWASP ASVS, SLSA |
 | F. Defence and incident response | Logging, detection rules, incident handling, cloud access control (IAM) | Run a mock incident from first alert to report | MITRE ATT&CK, Sigma rules |
+| G. AI security | Prompt injection, securing AI agents, red teaming, how attackers and defenders use AI | Attack an AI agent you built, then fix it | Syracuse CIS 400/600, PortSwigger LLM labs, OWASP |
 
 ## Study plans
 
@@ -21,3 +22,4 @@ Each elective runs 10 weeks, like the core course. Paid books are marked; everyt
 - [D. Blockchain security](d-blockchain-security.md)
 - [E. Secure software](e-secure-software.md)
 - [F. Defence and incident response](f-defence-incident-response.md)
+- [G. AI security](g-ai-security.md)
