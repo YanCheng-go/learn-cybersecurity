@@ -1,6 +1,6 @@
 # Overview
 
-Finish 3 courses in 9 to 12 months: the core course plus 2 electives. Each course runs 10 weeks at 10 to 15 hours a week, and you pass it at 80% or higher.
+Finish 3 courses: the core course plus 2 electives. Each course runs 10 weeks at 10 to 15 hours a week, and you pass it at 80% or higher.
 
 The structure copies [Stanford’s Cybersecurity Graduate Certificate](https://online.stanford.edu/programs/cybersecurity-graduate-certificate): one required course (CS155, Computer and Network Security) plus two security electives, each passed with a B or better. This summary is from memory and not checked against the live page.
 
