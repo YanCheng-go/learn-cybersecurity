@@ -16,6 +16,7 @@ A self-study plan modelled on Stanford's Cybersecurity Graduate Certificate: one
     - [G. AI security](docs/electives/g-ai-security.md)
 - [Progress checklist](docs/progress-checklist.md)
 - [One-month crash plan (10 hours a week)](docs/crash-plan.md)
+- [Prompts for learning with AI](docs/prompts.md)
 - Resources
     - [Learning materials by course](docs/resources/learning-materials.md)
     - [Videos, Coursera courses and books](docs/resources/videos-and-books.md)
