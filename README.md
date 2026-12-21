@@ -1,6 +1,6 @@
 # Self-study cybersecurity certificate
 
-A 9 to 12 month self-study plan modelled on Stanford's Cybersecurity Graduate Certificate: one core course plus two electives.
+A self-study plan modelled on Stanford's Cybersecurity Graduate Certificate: one core course plus two electives. Take the [full plan](docs/overview.md) for extensive learning, or the [one-month crash plan](docs/crash-plan.md) for a quick start.
 
 ## Contents
 
