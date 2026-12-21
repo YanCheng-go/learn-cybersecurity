@@ -13,6 +13,7 @@ A self-study plan modelled on Stanford's Cybersecurity Graduate Certificate: one
     - [D. Blockchain security](docs/electives/d-blockchain-security.md)
     - [E. Secure software](docs/electives/e-secure-software.md)
     - [F. Defence and incident response](docs/electives/f-defence-incident-response.md)
+    - [G. AI security](docs/electives/g-ai-security.md)
 - [Progress checklist](docs/progress-checklist.md)
 - [One-month crash plan (10 hours a week)](docs/crash-plan.md)
 - Resources
