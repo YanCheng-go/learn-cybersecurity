@@ -5,6 +5,7 @@ A self-study plan modelled on Stanford's Cybersecurity Graduate Certificate: one
 ## Contents
 
 - [Overview](docs/overview.md)
+- [Lab setup](docs/setup.md)
 - [Core course: Computer and Network Security](docs/core-course.md)
 - [Electives (pick 2)](docs/electives/README.md)
     - [A. Applied cryptography](docs/electives/a-applied-cryptography.md)
